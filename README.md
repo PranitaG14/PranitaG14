@@ -5,16 +5,17 @@
 
 ## The story so far
 
-I started building enterprise automation in **2014** at LTIMindtree, where a successful proof-of-concept for a Credit Note Application won a multimillion-dollar engagement. Over the next eight years I moved from individual contributor to team lead, designing BPMN workflows in Appian and Flowable, led a cross-functional team of **5** developers, and earned recognition for technical excellence and client impact at both Fujitsu and TCS.
+I started building enterprise automation in **2014** at Larsen & Toubro Infotech (LTI), where a successful proof-of-concept for a Credit Note Application won a multimillion-dollar engagement. Over the next eight years I moved from individual contributor to team lead, designing BPMN workflows in Appian and Flowable, led a cross-functional team of **5** developers, and earned recognition for technical excellence and client impact at both Fujitsu and TCS.
 
-At CloudNuro I build FinOps anomaly detection in Python and Firebase that reduces manual monitoring by **40–60%**.
+Today I am a Lead Engineer at CloudNuro, where I lead event-driven employee lifecycle automation in n8n and built FinOps anomaly detection in Python and Firebase that reduces manual monitoring by **40–60%**. I also prototype LLM-assisted operational workflows with OpenAI GPT-4, RAG over vector databases, and Claude Code for AI-assisted development.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |------------|-------|---------|
 | FinOps Alerts & Notifications | Python and Firebase feature detecting anomalies and usage threshold breaches across IaaS/SaaS | Reduced manual monitoring effort by **40–60%** with proactive customer notifications |
-| Employee Lifecycle Automation | Onboarding and offboarding workflows in n8n integrating HR systems and SaaS apps | Automation across identity providers and core applications |
+| Employee Lifecycle Automation | Event-driven onboarding and offboarding workflows in n8n integrating HR systems, identity providers and SaaS apps | Standardized HR and IT operations across platforms |
+| LLM-Assisted Operations | GPT-4 prompt engineering and RAG retrieval with vector databases, document segmentation and metadata filtering | Faster, contextual access to internal process knowledge |
 | UB CLOE Workflow Automation | Python-based system with data ingestion, visualization, and CSV-to-PDF report generation | Cut manual effort by **60%** and improved turnaround for department |
 | Commercial Loan Origination | BPMN and CMMN process models in Appian with REST API integrations and decision tables | Reduced manual processing time by approximately **35%** and improved SLA compliance |
 | Credit Note Application | Full PoC and implementation with SAIL forms, automated notifications, and role-based assignments | Won multimillion-dollar project; recognized with Individual Valuable Category Award |
@@ -42,10 +43,10 @@ I built a feature in Python and Firebase that detects anomalies and usage thresh
 - **Master of Science**, Management Information Systems (STEM), University at Buffalo, The State University of New York – *July 2024 – May 2025* – GPA **3.9/4.00**
 - **Appian Certified Associate Developer**, Appian – *Valid through 01/28/2027*
 - **AWS Certified Cloud Practitioner**, AWS – *Valid through 01/03/2028*
-- **Best Practice Award** for Kakushin Forum, Fujitsu Consulting India
+- **Best Practice Award** at the Kakushin Forum, Fujitsu Consulting India
 - **Star Silver Award** for exceptional client services and solution delivery, Fujitsu Consulting India
-- **Individual Valuable Category Award**, LTIMindtree
-- **LTI Pride Award** for technical excellence and client impact, LTIMindtree
+- **Individual Valuable Category Award**, Larsen & Toubro Infotech (LTI)
+- **LTI Pride Award** for technical excellence and client impact, Larsen & Toubro Infotech (LTI)
 
 ## What's next
 
