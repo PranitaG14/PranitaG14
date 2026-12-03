@@ -5,7 +5,7 @@
 
 ## The story so far
 
-I started building enterprise automation in **2014** at Larsen & Toubro Infotech (LTI), where a successful proof-of-concept for a Credit Note Application won a multimillion-dollar engagement. Over the next eight years I moved from individual contributor to team lead, designing BPMN workflows in Appian and Flowable, led a cross-functional team of **5** developers, and earned recognition for technical excellence and client impact at both Fujitsu and TCS.
+I started building enterprise automation in **2014** at Larsen & Toubro Infotech (LTI), where a successful proof-of-concept for a Credit Note Application won a multimillion-dollar engagement. Over the next eight years I moved from individual contributor to team lead, designing BPMN workflows in Appian and Flowable, led a cross-functional team of **5** developers, and earned recognition for technical excellence and client impact at both Fujitsu and LTI.
 
 Today I am a Lead Engineer at CloudNuro, where I lead event-driven employee lifecycle automation in n8n and built FinOps anomaly detection in Python and Firebase that reduces manual monitoring by **40–60%**. I also prototype LLM-assisted operational workflows with OpenAI GPT-4, RAG over vector databases, and Claude Code for AI-assisted development.
 
@@ -50,7 +50,7 @@ I built a feature in Python and Firebase that detects anomalies and usage thresh
 
 ## What's next
 
-[Email](mailto:paghebad@gmail.com) · [GitHub](https://github.com/PranitaG14)
+[Email](mailto:paghebad@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pranita-ghebad) · [Portfolio](https://pranitaghebad.com) · [GitHub](https://github.com/PranitaG14)
 
 ## Projects
 
